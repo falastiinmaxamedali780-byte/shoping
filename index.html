@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UniSmart – Smart Student Management System</title>
+  <meta name="description" content="UniSmart is a modern, responsive Smart Student Management System built for university administration, teachers, and students." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- =========================================================
+       LOGIN SCREEN
+       ========================================================= -->
+  <section id="loginScreen" class="login-screen" aria-label="Login">
+    <div class="login-shell">
+      <!-- Left Brand Showcase -->
+      <aside class="login-hero">
+        <div class="login-hero-bg" aria-hidden="true">
+          <div class="hero-orb hero-orb-1"></div>
+          <div class="hero-orb hero-orb-2"></div>
+          <div class="hero-grid"></div>
+        </div>
+        <div class="login-hero-content">
+          <div class="brand-lockup brand-lockup-light">
+            <div class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+                <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+              </svg>
+            </div>
+            <div>
+              <span class="brand-name">UniSmart</span>
+              <span class="brand-sub">Smart Student Management</span>
+            </div>
+          </div>
+
+          <h1 class="hero-title">Manage academics smarter, faster, and clearer.</h1>
+          <p class="hero-desc">
+            A unified university portal for administrators, faculty, and students to track enrollment, courses, daily attendance, exam results, and performance analytics.
+          </p>
+
+          <div class="hero-features">
+            <div class="hero-feature-item">
+              <span class="hero-feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              </span>
+              <div>
+                <strong>Role-Based Portals</strong>
+                <span>Tailored workflows for Admin, Teacher &amp; Student</span>
+              </div>
+            </div>
+            <div class="hero-feature-item">
+              <span class="hero-feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/><path d="m9 16 2 2 4-4"/></svg>
+              </span>
+              <div>
+                <strong>Live Attendance &amp; Grading</strong>
+                <span>Automatic grade calculation &amp; instant reports</span>
+              </div>
+            </div>
+            <div class="hero-feature-item">
+              <span class="hero-feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 20V10"/><path d="M12 20V4"/><path d="M6 20v-6"/></svg>
+              </span>
+              <div>
+                <strong>Visual Analytics</strong>
+                <span>Real-time charts with persistent localStorage</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-footer-note">
+            Computer Science University Project &bull; Academic Year 2026/2027
+          </div>
+        </div>
+      </aside>
+
+      <!-- Right Login Card -->
+      <main class="login-panel">
+        <div class="login-card">
+          <div class="mobile-login-brand">
+            <div class="brand-mark brand-mark-primary" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+                <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+              </svg>
+            </div>
+            <div>
+              <span class="brand-name">UniSmart</span>
+              <span class="brand-sub">Smart Student Management</span>
+            </div>
+          </div>
+
+          <div class="login-header">
+            <h2>Sign in to your account</h2>
+            <p>Select your role and enter your university credentials.</p>
+          </div>
+
+          <div class="role-tabs" role="tablist" aria-label="Select user role">
+            <button type="button" class="role-tab active" data-role="admin" role="tab" aria-selected="true">Admin</button>
+            <button type="button" class="role-tab" data-role="teacher" role="tab" aria-selected="false">Teacher</button>
+            <button type="button" class="role-tab" data-role="student" role="tab" aria-selected="false">Student</button>
+          </div>
+
+          <form id="loginForm" class="login-form" novalidate>
+            <div id="loginError" class="alert alert-danger hidden" role="alert"></div>
+
+            <div class="form-group">
+              <label for="loginUsername">Username</label>
+              <div class="input-icon-wrap">
+                <svg class="input-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                <input id="loginUsername" name="username" type="text" class="form-control" placeholder="e.g. admin" autocomplete="username" required />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="loginPassword">Password</label>
+              <div class="input-icon-wrap">
+                <svg class="input-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                <input id="loginPassword" name="password" type="password" class="form-control has-suffix" placeholder="Enter your password" autocomplete="current-password" required />
+                <button type="button" id="togglePasswordBtn" class="input-suffix-btn" aria-label="Toggle password visibility" title="Show/Hide password">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                </button>
+              </div>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-block btn-lg">
+              <span>Sign In</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </button>
+          </form>
+
+          <div class="demo-accounts">
+            <div class="demo-accounts-title">
+              <span>Quick Demo Accounts</span>
+              <span class="demo-hint">Click to auto-fill</span>
+            </div>
+            <div class="demo-grid">
+              <button type="button" class="demo-chip" data-demo-role="admin" data-demo-user="admin" data-demo-pass="admin123">
+                <span class="demo-role-badge badge-blue">Admin</span>
+                <span class="demo-creds"><code>admin</code> / <code>admin123</code></span>
+              </button>
+              <button type="button" class="demo-chip" data-demo-role="teacher" data-demo-user="teacher1" data-demo-pass="teacher123">
+                <span class="demo-role-badge badge-indigo">Teacher</span>
+                <span class="demo-creds"><code>teacher1</code> / <code>teacher123</code></span>
+              </button>
+              <button type="button" class="demo-chip" data-demo-role="student" data-demo-user="student1" data-demo-pass="student123">
+                <span class="demo-role-badge badge-sky">Student</span>
+                <span class="demo-creds"><code>student1</code> / <code>student123</code></span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       MAIN APPLICATION SHELL
+       ========================================================= -->
+  <div id="appShell" class="app-shell hidden">
+    <!-- Mobile Sidebar Overlay -->
+    <div id="sidebarOverlay" class="sidebar-overlay hidden" aria-hidden="true"></div>
+
+    <!-- Sidebar -->
+    <aside id="sidebar" class="sidebar" aria-label="Primary navigation">
+      <div class="sidebar-header">
+        <div class="brand-lockup">
+          <div class="brand-mark brand-mark-primary" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+              <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+            </svg>
+          </div>
+          <div>
+            <span class="brand-name">UniSmart</span>
+            <span class="brand-sub">Management Portal</span>
+          </div>
+        </div>
+        <button id="closeSidebarBtn" class="icon-btn mobile-only" aria-label="Close menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+
+      <div class="sidebar-role-card">
+        <div id="sidebarAvatar" class="avatar avatar-sm">AD</div>
+        <div class="sidebar-role-meta">
+          <div id="sidebarUserName" class="sidebar-user-name">Administrator</div>
+          <div id="sidebarUserRole" class="sidebar-user-role">System Admin</div>
+        </div>
+      </div>
+
+      <nav id="sidebarNav" class="sidebar-nav" aria-label="Main menu">
+        <!-- Populated dynamically based on role -->
+      </nav>
+
+      <div class="sidebar-footer">
+        <button id="logoutBtn" type="button" class="nav-link nav-link-logout">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/>
+            <polyline points="16 17 21 12 16 7"/>
+            <line x1="21" y1="12" x2="9" y2="12"/>
+          </svg>
+          <span>Logout</span>
+        </button>
+      </div>
+    </aside>
+
+    <!-- Main Column -->
+    <div class="main-wrapper">
+      <!-- Top Header -->
+      <header class="topbar">
+        <div class="topbar-left">
+          <button id="openSidebarBtn" class="icon-btn mobile-only" aria-label="Open menu">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+          </button>
+          <div>
+            <h1 id="pageTitle" class="page-title">Dashboard</h1>
+            <p id="pageSubtitle" class="page-subtitle">Overview of university performance &amp; statistics</p>
+          </div>
+        </div>
+
+        <div class="topbar-right">
+          <div class="date-pill" id="todayDatePill" title="Current date">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            <span id="todayDateText"></span>
+          </div>
+          <button id="resetDemoBtn" type="button" class="btn btn-outline btn-sm admin-only" title="Restore initial sample data">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="1 4 1 10 7 10"/><path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"/></svg>
+            <span class="hide-xs">Reset Demo</span>
+          </button>
+          <div class="user-chip">
+            <div id="topbarAvatar" class="avatar avatar-xs">AD</div>
+            <div class="user-chip-text hide-sm">
+              <span id="topbarUserName" class="user-chip-name">Admin</span>
+              <span id="topbarUserRole" class="user-chip-role">admin</span>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- Dynamic Page Content -->
+      <main id="appView" class="content-area" tabindex="-1"></main>
+
+      <!-- Footer -->
+      <footer class="app-footer">
+        <span><strong>UniSmart</strong> &copy; 2026 &mdash; Smart Student Management System</span>
+        <span>All changes saved locally in browser <code>localStorage</code></span>
+      </footer>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       REUSABLE FORM MODAL
+       ========================================================= -->
+  <div id="modalBackdrop" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-dialog" id="modalDialog">
+      <div class="modal-header">
+        <div>
+          <h3 id="modalTitle" class="modal-title">Modal Title</h3>
+          <p id="modalSubtitle" class="modal-subtitle hidden"></p>
+        </div>
+        <button type="button" id="modalCloseBtn" class="icon-btn" aria-label="Close modal">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <div id="modalBody" class="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       REUSABLE CONFIRM DIALOG
+       ========================================================= -->
+  <div id="confirmBackdrop" class="modal-backdrop hidden" role="alertdialog" aria-modal="true" aria-labelledby="confirmTitle" aria-describedby="confirmMessage">
+    <div class="modal-dialog modal-sm">
+      <div class="confirm-content">
+        <div id="confirmIcon" class="confirm-icon confirm-icon-danger" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+        </div>
+        <h3 id="confirmTitle">Confirm Action</h3>
+        <p id="confirmMessage">Are you sure you want to proceed?</p>
+        <div class="confirm-actions">
+          <button type="button" id="confirmCancelBtn" class="btn btn-outline">Cancel</button>
+          <button type="button" id="confirmOkBtn" class="btn btn-danger">Delete</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       TOAST NOTIFICATIONS
+       ========================================================= -->
+  <div id="toastContainer" class="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Scripts -->
+  <script src="js/data.js"></script>
+  <script src="js/modules.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
